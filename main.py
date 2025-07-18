@@ -9,3 +9,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def format_output(data):
+    return f"Temperature: {data.get('temp')}°C"
