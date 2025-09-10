@@ -1,7 +1,7 @@
 import sys
 
 def get_weather(city):
-    print(f"Fetching weather for: {city}")
+    print(f"Getting weather data for: {city}")
 
 def main():
     city = sys.argv[1] if len(sys.argv) > 1 else "London"
